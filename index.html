@@ -1,58 +1,120 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Food Delivery Application</title>
 
     <style>
         body {
-            font-family: Arial;
+            font-family: Arial, sans-serif;
             background-color: #f2f2f2;
             text-align: center;
+            margin: 0;
+        }
+
+        header {
+            background-color: darkgreen;
+            color: white;
+            padding: 25px;
         }
 
         h1 {
-            color: darkgreen;
+            margin: 0;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
         }
 
         .food {
             background: white;
-            margin: 20px auto;
+            width: 250px;
             padding: 20px;
-            width: 300px;
             border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .food h2 {
+            color: darkgreen;
+        }
+
+        .food p {
+            font-size: 18px;
         }
 
         button {
-            background: green;
+            background-color: darkgreen;
             color: white;
-            padding: 10px;
             border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 15px;
         }
     </style>
 </head>
 
 <body>
 
-    <h1>Food Delivery Application</h1>
+    <header>
+        <h1>Food Delivery Application</h1>
+        <p>Fresh Food Delivered to Your Doorstep</p>
+    </header>
 
-    <div class="food">
-        <h2>Pizza</h2>
-        <p>Price: Rs. 250</p>
-        <button>Order Now</button>
+    <h2>Our Food Menu</h2>
+
+    <div class="menu">
+
+        <div class="food">
+            <h2>Pizza</h2>
+            <p>Price: Rs. 200</p>
+            <button onclick="orderFood('Pizza')">Order Now</button>
+        </div>
+
+        <div class="food">
+            <h2>Burger</h2>
+            <p>Price: Rs. 100</p>
+            <button onclick="orderFood('Burger')">Order Now</button>
+        </div>
+
+        <div class="food">
+            <h2>Chicken Biriyani</h2>
+            <p>Price: Rs. 180</p>
+            <button onclick="orderFood('Chicken Biriyani')">Order Now</button>
+        </div>
+
+        <div class="food">
+            <h2>Chicken Noodles</h2>
+            <p>Price: Rs. 150</p>
+            <button onclick="orderFood('Chicken Noodles')">Order Now</button>
+        </div>
+
     </div>
 
-    <div class="food">
-        <h2>Burger</h2>
-        <p>Price: Rs. 120</p>
-        <button>Order Now</button>
-    </div>
+    <footer>
+        <p>© 2026 Food Delivery Application</p>
+    </footer>
 
-    <div class="food">
-        <h2>Biriyani</h2>
-        <p>Price: Rs. 180</p>
-        <button>Order Now</button>
-    </div>
+    <script>
+        function orderFood(foodName) {
+            alert("Your order for " + foodName + " has been placed successfully!");
+        }
+    </script>
 
 </body>
 </html>
