@@ -6,11 +6,16 @@ pipeline {
         timestamps()
     }
 
+    triggers {
+        pollSCM('H/2 * * * *')
+    }
+
     environment {
         STAGING_DIR = 'C:\\Jenkins\\staging\\Food-Delivery-App'
     }
 
     stages {
+
         stage('1. Checkout') {
             steps {
                 echo 'Retrieving source code from GitHub'
